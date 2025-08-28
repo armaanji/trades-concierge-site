@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trades Concierge — Quotes in under 15 minutes</title>
+  <meta name="description" content="Stop losing jobs to slow quoting and missed calls. Trades Concierge drafts quotes from your price book, follows up, books appointments, and posts invoices to Xero.">
+  <meta property="og:title" content="Trades Concierge — Quotes in under 15 minutes">
+  <meta property="og:description" content="Draft quotes in minutes, follow-ups done for you, appointments & payments, Xero drafts (Pro).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://your-domain.github.io/">
+  <meta name="theme-color" content="#0ea5e9">
+  <style>
+    :root{
+      --bg:#0b1220; --card:#0f1729; --muted:#9fb0d1; --text:#e6efff; --accent:#0ea5e9; --accent-2:#22d3ee; --ok:#22c55e; --warn:#f59e0b;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,#0b1220 0%,#0e1630 100%);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial,'Noto Sans',sans-serif;line-height:1.5}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .nav{position:sticky;top:0;backdrop-filter:saturate(140%) blur(8px);background:rgba(11,18,32,.7);border-bottom:1px solid rgba(255,255,255,.06);z-index:50}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;gap:10px;align-items:center;font-weight:700}
+    .logo{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:inline-block}
+    .nav-cta a{display:inline-block;margin-left:10px;padding:10px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.12)}
+    .btn{display:inline-block;padding:14px 20px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#001622;font-weight:700;box-shadow:0 6px 18px rgba(34,211,238,.25)}
+    .btn-outline{display:inline-block;padding:14px 20px;border-radius:12px;border:1px solid rgba(255,255,255,.2);color:var(--text)}
+    .hero{padding:56px 0 28px;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+    @media (max-width:920px){.hero{grid-template-columns:1fr} .nav-cta{display:none}}
+    .hero h1{font-size:48px;line-height:1.05;margin:0}
+    .sub{color:var(--muted);margin:14px 0 22px}
+    .card{background:linear-gradient(180deg,#0f1729 0%, #0f1833 100%);border:1px solid rgba(255,255,255,.06);border-radius:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 12px 40px rgba(0,0,0,.35)}
+    .video{aspect-ratio:16/9;width:100%;border:0;border-radius:16px;background:#000}
+    .badges{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+    .badge{padding:6px 10px;border-radius:999px;background:rgba(14,165,233,.12);border:1px solid rgba(14,165,233,.35);font-size:12px;color:#bfe8ff}
+    .section{padding:36px 0}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    @media (max-width:900px){.grid-3,.grid-2{grid-template-columns:1fr}}
+    .item{padding:18px}
+    .item h3{margin:0 0 6px}
+    .muted{color:var(--muted)}
+    .price{font-size:42px;font-weight:800}
+    .list{margin:10px 0 0;padding-left:18px}
+    .faq details{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);padding:12px 14px;border-radius:12px}
+    .faq details+details{margin-top:10px}
+    .footer{padding:28px 0;color:#b7c5e4;border-top:1px solid rgba(255,255,255,.06);margin-top:24px}
+    /* small helper */
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);font-size:12px;color:#b7c5e4}
+    .kpis{display:flex;gap:10px;flex-wrap:wrap}
+  </style>
+  <!--
+    QUICK EDIT NOTES
+    - Replace CALENDLY_URL and INTAKE_URL with your real links (search in this file).
+    - Swap "Your City" with your target area.
+    - Replace the Loom embed src with your 60s video (or comment out the iframe).
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Trades Concierge",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "offers": {"@type":"Offer","priceCurrency":"GBP","price":"10","description":"Base plan"},
+    "description": "Quote-to-cash concierge for trades. Drafts quotes from your price book, follows up, books appointments, and posts invoices to Xero."
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand"><span class="logo"></span><span>Trades Concierge</span></div>
+      <div class="nav-cta">
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a class="btn" href="https://calendly.com/yourname/12-min-demo" target="_blank" rel="noopener">Book 12‑min demo</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="badges">
+          <span class="badge">For plumbers & electricians</span>
+          <span class="badge">Your City + nearby</span>
+          <span class="badge">Go live in 24h</span>
+        </div>
+        <h1>Quotes in under 15 minutes.<br>Follow‑ups done for you.</h1>
+        <p class="sub">An AI concierge that reads enquiries, drafts quotes from your price book, nudges approval, books appointments, and posts invoices to Xero (Pro).</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="https://calendly.com/yourname/12-min-demo" target="_blank" rel="noopener">Book 12‑min demo</a>
+          <a class="btn-outline" href="https://tally.so/r/your-intake-form" target="_blank" rel="noopener">Become a pilot customer</a>
+        </div>
+        <div class="kpis" style="margin-top:14px">
+          <span class="pill">Lead → Quote: <b>&lt;15m</b></span>
+          <span class="pill">Follow-ups: Day 0/2/4</span>
+          <span class="pill">Approval → Xero draft</span>
+        </div>
+      </div>
+      <div class="card" style="padding:14px">
+        <!-- Replace the src below with your Loom/YT share URL -->
+        <iframe class="video" src="https://www.loom.com/embed/your-demo-video" allow="autoplay; fullscreen"></iframe>
+      </div>
+    </section>
+
+    <section id="how" class="section">
+      <h2>How it works</h2>
+      <div class="grid-3">
+        <div class="card item">
+          <h3>1) Connect</h3>
+          <p class="muted">Forward your enquiry inbox and upload (or paste a link to) your price book. We can start from our template today.</p>
+        </div>
+        <div class="card item">
+          <h3>2) We draft</h3>
+          <p class="muted">We map common jobs, draft quotes in minutes, and send friendly nudges for approval by email/SMS/WhatsApp (Pro).</p>
+        </div>
+        <div class="card item">
+          <h3>3) You approve</h3>
+          <p class="muted">Approve or edit quotes and appointments. On approval, we can send a Stripe link and create a Xero draft invoice.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>What you get</h2>
+      <div class="grid-2">
+        <div class="card item">
+          <ul class="list">
+            <li>Quotes in <b>&lt;15 minutes</b> in working hours</li>
+            <li><b>Follow-ups Day 0/2/4</b> so leads don’t go cold</li>
+            <li><b>Appointments</b> with approval + ICS calendar feed</li>
+            <li><b>Stripe</b> payment links on approval</li>
+            <li><b>Xero</b> draft invoices (Pro)</li>
+          </ul>
+        </div>
+        <div class="card item">
+          <ul class="list">
+            <li>Owner dashboard: KPIs, approvals, activity log</li>
+            <li>RAG docs for FAQs/pricing notes (Pro)</li>
+            <li>Phone bot & minutes metering (Business)</li>
+            <li>Data privacy: configurable retention & DPA available</li>
+            <li>Go live in 24 hours (pilot)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <h2>Pilot & Plans</h2>
+      <div class="grid-3">
+        <div class="card item">
+          <div class="muted">Pilot (14 days)</div>
+          <div class="price">£49</div>
+          <p class="muted">Pay only if we add ≥3 extra accepted quotes.</p>
+          <a class="btn" href="https://tally.so/r/your-intake-form" target="_blank" rel="noopener">Start pilot</a>
+        </div>
+        <div class="card item">
+          <div class="muted">Base</div>
+          <div class="price">£10<span style="font-size:16px">/mo</span></div>
+          <ul class="list">
+            <li>150 messages / 15 quotes</li>
+            <li>Email ingest & dashboard</li>
+          </ul>
+        </div>
+        <div class="card item">
+          <div class="muted">Pro</div>
+          <div class="price">£59<span style="font-size:16px">/mo</span></div>
+          <ul class="list">
+            <li>500 messages / 60 minutes / 50 quotes / 50 docs</li>
+            <li>WhatsApp, Xero drafts, RAG docs</li>
+          </ul>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:8px">Business (£99/mo): 1500 messages / 180 minutes / unlimited quotes / 200 docs + phone bot & multi‑user.</p>
+    </section>
+
+    <section class="section faq">
+      <h2>FAQ</h2>
+      <details>
+        <summary>Is it accurate?</summary>
+        <p>Quotes come from <b>your</b> price book. We flag low‑confidence cases for your approval before sending.</p>
+      </details>
+      <details>
+        <summary>Do I lose control?</summary>
+        <p>No. You approve quotes/appointments and can pause anytime. Everything’s visible in your dashboard.</p>
+      </details>
+      <details>
+        <summary>Do I need Xero?</summary>
+        <p>No—if Xero isn’t connected yet, we simulate invoice drafts during the pilot.</p>
+      </details>
+    </section>
+
+    <section class="section card" style="padding:18px">
+      <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between">
+        <div>
+          <h3 style="margin:0">Ready to stop losing jobs to slow quoting?</h3>
+          <p class="muted" style="margin:6px 0 0">Book a 12‑minute walkthrough or start the pilot today.</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn" href="https://calendly.com/yourname/12-min-demo" target="_blank" rel="noopener">Book 12‑min demo</a>
+          <a class="btn-outline" href="https://tally.so/r/your-intake-form" target="_blank" rel="noopener">Start pilot</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+      <div>© <span id="y"></span> Trades Concierge • Built for trades in <b>Your City</b></div>
+      <div style="display:flex;gap:12px">
+        <a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a>
+        <span>•</span>
+        <a href="https://wa.me/447000000000" target="_blank" rel="noopener">WhatsApp us</a>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
